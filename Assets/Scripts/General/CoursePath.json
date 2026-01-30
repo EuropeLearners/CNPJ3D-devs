@@ -1,0 +1,82 @@
+{
+    "name": "My Course",
+    "email": "ar@hji.com",
+    "inCharge": "sahil",
+    "description": "Regarding This Course",
+    "modules": [
+        {
+            "name": "Meeting Room",
+            "type": "Game",
+            "experience": "Meeting Room",
+            "category": "65fd49d58ad0f8171c67",
+            "categoryName": "Game1",
+            "description": "asd"
+        },
+        {
+            "name": "Pyramid Race",
+            "type": "Game",
+            "experience": "Pyramid Race",
+            "category": "65fd49d58ad0f8171c67",
+            "categoryName": "Game1",
+            "description": "asd"
+        },
+        
+        {
+            "name": "Video1",
+            "type": "Video",
+            "experience": "Video",
+            "url": "https://test-cybertribe.nyc3.cdn.digitaloceanspaces.com/upload/upload_f0707a3b46007b367b9e56eaf681bf3a.mov",
+            "location": "B",
+            "description": "This is asdasd"
+        },
+        {
+            "name": "Video2",
+            "type": "Video",
+            "experience": "Video",
+            "url": "https://test-cybertribe.nyc3.cdn.digitaloceanspaces.com/upload/upload_1f1c927dd0cee8b88bc7e67957f19f40.mp4",
+            "location": "B",
+            "description": "This is asdasd"
+        },
+        
+       
+        
+       
+        {
+            "name": "PDF",
+            "type": "PDF",
+            "experience": "PDF",
+            "url": "https://test-cybertribe.nyc3.cdn.digitaloceanspaces.com/upload/upload_5f1ceae63fbd4d4c2f2412cb7e26f430.pdf",
+            "location": "A"
+        },
+     
+        {
+            "type": "PDF",
+            "experience": "PDF",
+            "url": "https://test-cybertribe.nyc3.cdn.digitaloceanspaces.com/upload/upload_5f1ceae63fbd4d4c2f2412cb7e26f430.pdf",
+            "name": "SomeOneIs",
+            "location": "A"
+        },
+        {
+            "name": "Zero Waste",
+            "type": "Game",
+            "experience": "Zero Waste",
+            "category": "65fd49d58ad0f8171c67",
+            "categoryName": "Game1",
+            "description": "asd"
+        }
+       
+       
+    ],
+    "slug": "my-course",
+    "creatorID": "65fd4915ed32e2af8249",
+    "$id": "65fd4a287f6c86950f39",
+    "$createdAt": "2024-03-22T09:06:48.522+00:00",
+    "$updatedAt": "2024-05-22T05:16:44.244+00:00",
+    "$permissions": [
+        "read(\"user:65fd4915ed32e2af8249\")",
+        "update(\"user:65fd4915ed32e2af8249\")",
+        "delete(\"user:65fd4915ed32e2af8249\")"
+    ],
+    "$databaseId": "bmc-db",
+    "$collectionId": "learningJourney"
+}

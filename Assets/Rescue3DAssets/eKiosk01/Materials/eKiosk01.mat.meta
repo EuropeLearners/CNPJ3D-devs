@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: fab5d772704075945bff1cb6c3a3732a
+timeCreated: 1584176864
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 67541
+  packageName: Multimedia Kiosk
+  packageVersion: 2
+  assetPath: Assets/Rescue3DAssets/eKiosk01/Materials/eKiosk01.mat
+  uploadId: 421550

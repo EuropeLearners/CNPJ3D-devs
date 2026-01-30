@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: c7b61392a102efd45b1260ea72f5fea7
+timeCreated: 1584176918
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 67541
+  packageName: Multimedia Kiosk
+  packageVersion: 2
+  assetPath: Assets/Rescue3DAssets/eKiosk01/eKiosk01.prefab
+  uploadId: 421550
